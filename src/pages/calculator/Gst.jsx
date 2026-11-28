@@ -95,26 +95,29 @@ function Gst() {
       {/* =========================
     HERO / BANNER SECTION
 ========================== */}
+
+
+
+{/* Hero / Banner Section */}
 <section
-  className="relative flex min-h-[300px] items-center overflow-hidden bg-cover bg-center py-16 sm:min-h-[340px] sm:py-20 md:min-h-[380px] md:py-24"
+  className="relative flex min-h-[240px] items-center overflow-hidden bg-cover bg-center py-12 sm:min-h-[300px] sm:py-16 md:min-h-[380px] md:py-24"
   style={{ backgroundImage: `url(${bgImage})` }}
 >
-  {/* Dark Navy Background Overlay */}
-  <div className="absolute inset-0 z-10 bg-[#0B2A4A]/75"></div>
+  {/* Dark Navy Overlay */}
+  <div className="absolute inset-0 z-10 bg-[#0B2A4A]/80"></div>
 
-  {/* Right Side Clip-Path Overlay */}
+  {/* Right Side Design */}
   <div
     className="absolute right-0 top-0 z-20 hidden h-full w-2/5 bg-[#0A1F3A]/50 md:block"
-    style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%, 20% 100%)" }}
+    style={{
+      clipPath: "polygon(0 0, 100% 0, 100% 100%, 20% 100%)",
+    }}
   ></div>
-
-  
 
   {/* Banner Content */}
   <div className="relative z-30 mx-auto w-full max-w-[1300px] px-4 sm:px-6 lg:px-8">
-    <div className="flex flex-col items-center md:items-start">
-      {/* Title */}
-      <h1 className="text-center font-primary text-4xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
+    <div className="flex flex-col items-center text-center md:items-start md:text-left">
+      <h1 className="font-primary text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
         GST Calculator
       </h1>
 
@@ -123,20 +126,20 @@ function Gst() {
         className="mt-3 flex items-center justify-center text-sm font-medium text-white sm:text-base md:justify-start"
         aria-label="Breadcrumb"
       >
-        <ol className="inline-flex items-center space-x-2">
+        <ol className="flex flex-wrap items-center justify-center gap-2 md:justify-start">
           <li>
             <a
               href="/"
-              className="text-white transition-all hover:underline"
+              className="text-white transition-all hover:text-[#F5B800] hover:underline"
             >
               Home
             </a>
           </li>
-          <li className="flex items-center text-white">
-            <span className="mx-2 text-white/80">&gt;</span>
-            <span className="font-semibold text-[#F5B800]">
-              GST Calculator
-            </span>
+
+          <li className="text-white/70">&gt;</li>
+
+          <li className="font-semibold text-[#F5B800]">
+            GST Calculator
           </li>
         </ol>
       </nav>

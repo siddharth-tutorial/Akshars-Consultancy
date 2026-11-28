@@ -16,50 +16,65 @@ import {
 
 import bgImage from "../assets/bg1.webp";
 import Loader from "./Loader";
+import { FaBuilding, FaCalculator, FaFileInvoice } from "react-icons/fa6";
 
 const services = [
   {
     icon: <FaBalanceScale size={36} className="text-[#F5B800]" />,
     title: "Business Structuring",
-    desc: "Helping you choose the right legal structure for optimal taxation and compliance.",
+    desc: "Choose the right business structure with expert company registration, taxation and compliance guidance.",
+  
   },
   {
     icon: <FaLightbulb size={36} className="text-[#F5B800]" />,
     title: "Tax Strategy & Planning",
-    desc: "Proactive planning to reduce your tax liability while ensuring legal compliance.",
+        desc: "Get professional tax planning services to manage tax liabilities and maintain financial compliance.",
   },
   {
     icon: <FaHandsHelping size={36} className="text-[#F5B800]" />,
     title: "Government Subsidy Advisory",
-    desc: "Expert guidance on subsidies and schemes available for your business type.",
+        desc: "Explore suitable government subsidy schemes with expert business finance and application guidance.",
   },
   {
     icon: <FaClipboardCheck size={36} className="text-[#F5B800]" />,
     title: "Compliance Health Check",
-    desc: "We review your financial & regulatory health and flag any red zones.",
+    desc: "Review your financial records and regulatory compliance to identify gaps and improve accuracy.",
   },
   {
     icon: <FaLaptopCode size={36} className="text-[#F5B800]" />,
     title: "Digital Filing Assistance",
-    desc: "Ensuring timely and accurate filings of all required documents through digital platforms.",
+     desc: "Simplify GST returns, income tax filing and essential financial documentation through digital support.",
   },
   {
     icon: <FaCogs size={36} className="text-[#F5B800]" />,
     title: "Process Optimization",
-    desc: "Streamlining internal accounting and compliance processes for efficiency.",
+        desc: "Improve accounting and financial workflows with organized bookkeeping and compliance management.",
   },
 ];
 
 const aboutPoints = [
-  "Company Registration",
-  "Project Finance & Business Loans",
-  "Government Subsidies",
-  "Taxation, GST, Audit & Assurance",
-  "Financial Strategy & Advisory",
+  "Expert Tax Consultation",
+  "Accurate Financial Reporting",
+  "Reliable Accounting Support",
+  "Timely Tax Filing Services",
+  "Business Compliance Assistance",
+  "Client-Focused Solutions",
+];
+const visionPoints = [
+  {
+    icon: <FaBuilding />,
+    title: "Business Growth",
+    desc: "Supporting businesses with practical financial guidance and professional consultancy.",
+  },
+  {
+    icon: <FaFileInvoice />,
+    title: "Financial Compliance",
+    desc: "Helping individuals and businesses manage taxation and regulatory responsibilities.",
+  },
 ];
 
 function About() {
-  const [hovered, setHovered] = useState(null);
+  
   const [loading, setLoading] = useState(true);
 
   // Scroll to top section
@@ -79,6 +94,7 @@ function About() {
   if (loading) {
     return <Loader />;
   }
+  
 
   return (
     <div id="about-section">
@@ -87,28 +103,25 @@ function About() {
       {/* =========================
     HERO / BANNER SECTION
 ========================== */}
-<section
-  className="relative flex min-h-[300px] items-center overflow-hidden bg-cover bg-center py-16 sm:min-h-[340px] sm:py-20 md:min-h-[380px] md:py-24"
-  style={{ backgroundImage: `url(${bgImage})` }}
->
-  {/* Dark Navy Background Overlay */}
-  <div className="absolute inset-0 z-10 bg-[#0B2A4A]/75"></div>
+      <section
+          className="relative flex min-h-[260px] sm:min-h-[320px] md:min-h-[380px] items-center overflow-hidden bg-cover bg-center py-14 sm:py-20"
+          style={{ backgroundImage: `url(${bgImage})` }}
+        >
+          <div className="absolute inset-0 bg-[#0B2A4A]/80"></div>
 
-  {/* Right Side Clip-Path Overlay */}
-  <div
-    className="absolute right-0 top-0 z-20 hidden h-full w-2/5 bg-[#0A1F3A]/50 md:block"
-    style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%, 20% 100%)" }}
-  ></div>
-
-  
-
+          <div
+            className="absolute right-0 top-0 hidden h-full w-2/5 bg-[#0A1F3A]/50 md:block"
+            style={{
+              clipPath: "polygon(0 0, 100% 0, 100% 100%, 20% 100%)",
+            }}
+          ></div>
   {/* Banner Content */}
-  <div className="relative z-30 mx-auto w-full max-w-[1300px] px-4 sm:px-6 lg:px-8">
-    <div className="flex flex-col items-center md:items-start">
+   <div className="relative z-10 mx-auto w-full max-w-[1300px] px-4 sm:px-6 lg:px-8">
+    <div className="flex flex-col items-center text-center md:items-start md:text-left">
       {/* Title */}
-      <h1 className="text-center font-primary text-4xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
-        About Us
-      </h1>
+        <h1 className="text-center font-primary text-3xl font-bold leading-tight text-white sm:text-3xl md:text-4xl lg:text-5xl">
+                About Us
+              </h1>
 
       {/* Breadcrumb */}
       <nav
@@ -125,127 +138,189 @@ function About() {
   </div>
 </section>
       {/* About Us Section */}
-      <section className="max-w-7xl mx-auto px-4 my-12">
-        <div className="grid md:grid-cols-2 gap-10 items-center">
-          <div className="bg-white rounded-lg shadow-sm h-full p-6">
-            <h2 className="text-3xl font-bold mb-4 text-[#0B2A4A]">About Us</h2>
+      
+              <section className="mx-auto my-12 sm:my-16 max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-8 md:grid-cols-2 md:gap-12">
+            <div className="order-2 md:order-1">
+              <span className="mb-3 inline-block text-sm font-semibold uppercase tracking-wider text-[#F5B800]">
+                Who We Are
+              </span>
 
-            <p className="mb-4">
-              <strong>Akshar  Tax  Consultancy</strong> is a trusted tax consultancy
-              firm based in Ahmedabad, Gujarat. We specialize in:
-            </p>
+              <h2 className="text-xl  sm:text-2xl md:text-3xl lg:text-3xl font-bold text-[#0B2A4A] mb-3 sm:mb-5 leading-snug sm:leading-tight">
+                Trusted Tax & Financial Consultancy Services
+              </h2>
 
-            <ul className="list-none p-0 mb-4 space-y-2">
-              {aboutPoints.map((item, index) => (
-                <li key={index} className="flex items-center">
-                  <FaCheck className="text-[#F5B800] mr-2.5 shrink-0" />
-                  {item}
-                </li>
-              ))}
-            </ul>
+              <p className="mb-5 text-sm leading-7 text-gray-600 sm:text-base text-justify">
+                <strong>Akshar Tax Consultancy</strong> is a trusted tax
+                consultant in Ahmedabad, Gujarat, providing professional
+                taxation, accounting and financial consultancy services.
+                We help individuals, startups and businesses with company
+                registration, project finance, business loans, GST compliance,
+                income tax filing, audit and assurance, and government
+                subsidy guidance.
+              </p>
 
-            <p>Driven by integrity, insight, and compliance excellence.</p>
+              <h3 className="mb-4 text-lg font-bold text-[#0B2A4A] sm:text-xl">
+                Our Core Consultancy Services
+              </h3>
+
+         <ul className="mb-6 grid gap-3 sm:grid-cols-2">
+  {aboutPoints.map((item, index) => (
+    <li
+      key={index}
+      className="flex items-start gap-2 text-sm leading-6 text-gray-600 sm:text-base"
+    >
+      <FaCheck className="mt-1 shrink-0 text-[#F5B800]" />
+      <span>{item}</span>
+    </li>
+  ))}
+</ul>
+            </div>
+
+            <div className="order-1 h-[260px] overflow-hidden rounded-2xl shadow-lg sm:h-[350px] md:order-2 md:h-[430px]">
+              <img
+               src="https://avatars.mds.yandex.net/i?id=ba83c359c06a2e7419744f9466ec5c0edb66c543-10465625-images-thumbs&n=13" alt="Akshar Tax Consultancy professional tax and financial services"
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </div>
           </div>
-
-          <div className="rounded shadow-lg overflow-hidden h-[350px]">
-            <img
-              src="https://avatars.mds.yandex.net/i?id=ba83c359c06a2e7419744f9466ec5c0edb66c543-10465625-images-thumbs&n=13"
-              alt="Who we are"
-              loading="lazy"
-              className="w-full h-full object-contain"
-            />
-          </div>
-        </div>
-      </section>
+        </section>
 
       {/* Mission & Vision */}
-      <section className="max-w-7xl mx-auto px-4 my-12">
-        <div className="bg-[#0B2A4A] rounded-[24px] shadow-xl p-6">
-          <div className="grid md:grid-cols-2">
-            {/* Vision */}
-            <div
-              className="relative text-center md:text-left md:pr-8"
-              onMouseEnter={() => setHovered("vision")}
-              onMouseLeave={() => setHovered(null)}
-            >
-              <FaEye
-                size={32}
-                className="text-[#D1D3D4] mb-3 mx-auto md:mx-0"
-              />
-              <h4
-                className={`text-2xl font-bold mb-3 cursor-pointer transition-colors duration-300 ${
-                  hovered === "vision" ? "text-[#F5B800]" : "text-[#ffffff]"
-                }`}
-              >
-                Our Vision
-              </h4>
-              <p className="text-[#D1D3D4]">
-                To revolutionize tax consultancy by making financial services
-                accessible and seamless. We envision a future where compliance
-                and success go hand-in-hand.
-              </p>
-
-              {/* Divider (desktop only) */}
-              <div className="hidden md:block absolute right-0 top-[10%] bottom-[10%] w-px opacity-80 bg-gradient-to-b from-[#fff] via-[#ffffff] to-[#fff]" />
+      
+<section className="mx-auto my-12 max-w-7xl px-4 sm:my-16 sm:px-6 lg:px-8">
+          <div className="overflow-hidden rounded-2xl bg-[#0B2A4A] p-6 shadow-xl sm:p-8 md:p-10">
+            <div className="mb-8 text-center">
+              <span className="text-sm font-semibold uppercase tracking-wider text-[#F5B800]">
+                Our Purpose
+              </span>
+              <h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl md:text-4xl">
+                Our Vision & Mission
+              </h2>
             </div>
 
-            {/* Mission */}
-            <div
-              className="text-center md:text-left mt-6 md:mt-0 md:pl-8"
-              onMouseEnter={() => setHovered("mission")}
-              onMouseLeave={() => setHovered(null)}
-            >
-              <FaRocket
-                size={32}
-                className="text-[#D1D3D4] mb-3 mx-auto md:mx-0"
-              />
-              <h4
-                className={`text-2xl font-bold mb-3 cursor-pointer transition-colors duration-300 ${
-                  hovered === "mission" ? "text-[#F5B800]" : "text-[#fff]"
-                }`}
-              >
-                Our Mission
-              </h4>
-              <p className="text-[#D1D3D4]">
-                To empower businesses and individuals by offering trustworthy
-                guidance, financial clarity, and end-to-end support from
-                registration to long-term planning.
-              </p>
+            <div className="grid gap-8 md:grid-cols-2 md:gap-10">
+              {/* VISION */}
+              <div className="relative text-center md:border-r md:border-white/20 md:pr-8 md:text-left">
+                <FaEye className="mx-auto mb-4 text-3xl text-[#F5B800] md:mx-0" />
+
+                <h3 className="mb-3 text-xl font-bold text-white sm:text-2xl">
+                  Our Vision
+                </h3>
+
+                <p className="text-sm leading-7 text-gray-300 sm:text-base">
+                  Our vision is to make tax, GST and financial consultancy
+                  services simple and accessible for individuals and
+                  businesses. We aim to build lasting relationships through
+                  transparent guidance, professional expertise and reliable
+                  financial solutions.
+                </p>
+              </div>
+
+              {/* MISSION */}
+              <div className="text-center md:pl-2 md:text-left">
+                <FaRocket className="mx-auto mb-4 text-3xl text-[#F5B800] md:mx-0" />
+
+                <h3 className="mb-3 text-xl font-bold text-white sm:text-2xl">
+                  Our Mission
+                </h3>
+
+                <p className="text-sm leading-7 text-gray-300 sm:text-base">
+                  Our mission is to support businesses and individuals with
+                  reliable GST consultancy, income tax filing, accounting,
+                  business registration and financial advisory services. We
+                  strive to simplify compliance and help clients make informed
+                  financial decisions.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-8 grid gap-4 border-t border-white/20 pt-7 sm:grid-cols-2">
+              {visionPoints.map((item, index) => (
+                <div key={index} className="flex items-start gap-4">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/10 text-xl text-[#F5B800]">
+                    {item.icon}
+                  </div>
+                  <div>
+                    <h4 className="mb-1 font-semibold text-white">
+                      {item.title}
+                    </h4>
+                    <p className="text-sm leading-6 text-gray-300">
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
       {/* Services */}
-      <section className="max-w-7xl mx-auto px-4 my-12">
-        <h2 className="text-center text-3xl md:text-4xl font-bold mb-4 text-[#0B2A4A]">
-          Expert Tax Consultancy Services
-        </h2>
-        <p className="text-center text-gray-500 mb-10">
-          We provide strategic tax advice and compliance solutions tailored for
-          your business and financial goals.
-        </p>
+      
+  <section className="mx-auto my-12 max-w-7xl px-4 sm:my-16 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-10 max-w-3xl text-center">
+            <span className="text-sm font-semibold uppercase tracking-wider text-[#F5B800]">
+              What We Offer
+            </span>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {services.map((service, index) => (
-            <div
-              key={index}
-              className="group bg-white rounded-lg shadow-sm p-6 text-center cursor-pointer transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_10px_20px_rgba(0,0,0,0.2)]"
-            >
-              <div className="mb-3">
-                <span className="inline-block transition-transform duration-[600ms] group-hover:[transform:rotateY(360deg)]">
+            <h2 className="text-xl  sm:text-2xl md:text-3xl lg:text-3xl font-bold text-[#0B2A4A] mb-3 sm:mb-5 leading-snug sm:leading-tight">
+              Professional Tax & Financial Consultancy Services
+            </h2>
+
+            <p className="mt-4 text-sm leading-7 text-gray-600 sm:text-base">
+              Explore our tax consultancy services in Ahmedabad, designed to
+              support business registration, tax planning, GST compliance,
+              financial management and government subsidy assistance. We
+              provide practical guidance to help businesses maintain accurate
+              records and meet their financial obligations.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {services.map((service, index) => (
+              <article
+                key={index}
+                className="group flex h-full flex-col items-center rounded-xl border border-gray-100 bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#F5B800]/50 hover:shadow-lg sm:p-7"
+              >
+                <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-[#0B2A4A]/5 text-3xl text-[#F5B800] transition-all duration-500 group-hover:rotate-[360deg] group-hover:bg-[#0B2A4A]">
                   {service.icon}
-                </span>
-              </div>
-              <h5 className="text-lg font-semibold mb-2 text-[#0A1F3A]">
-                {service.title}
-              </h5>
-              <p className="text-gray-500 text-sm">{service.desc}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+                </div>
 
+                <h3 className="mb-3 text-lg font-bold leading-snug text-[#0B2A4A] sm:text-xl">
+                  {service.title}
+                </h3>
+
+                <p className="text-sm leading-7 text-gray-600 sm:text-base">
+                  {service.desc}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* CTA SECTION */}
+        <section className="mx-auto mb-12 max-w-7xl px-4 sm:mb-16 sm:px-6 lg:px-8">
+          <div className="rounded-2xl bg-[#0B2A4A] px-5 py-9 text-center sm:px-10 sm:py-12">
+            <FaCalculator className="mx-auto mb-4 text-3xl text-[#F5B800]" />
+
+            <h2 className="mx-auto max-w-3xl text-2xl font-bold leading-snug text-white sm:text-3xl md:text-4xl">
+              Need Professional Tax & Financial Guidance?
+            </h2>
+
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-300 sm:text-base">
+              Connect with Akshar Tax Consultancy for reliable GST, income
+              tax, accounting and financial consultancy services.
+            </p>
+
+            <Link
+              to="/contact"
+              className="mt-6 inline-flex items-center justify-center rounded-lg bg-[#F5B800] px-7 py-3 text-sm font-bold text-[#0B2A4A] no-underline transition hover:bg-white sm:text-base"
+            >
+              Contact Us
+            </Link>
+          </div>
+        </section>
       <Footer />
     </div>
   );

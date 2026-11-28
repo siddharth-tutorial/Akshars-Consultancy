@@ -1,0 +1,60 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://akshartaxconsultancy.com/</loc>
+  </url>
+
+  <!-- Company Pages -->
+  <url>
+    <loc>https://akshartaxconsultancy.com/about</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/team</loc>
+  </url>
+
+  <!-- Service Pages -->
+  <url>
+    <loc>https://akshartaxconsultancy.com/service</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/service/msme</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/service/bookeeping</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/service/audit</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/service/taxreturn</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/service/payroll</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/service/foreign</loc>
+  </url>
+
+  <!-- Calculator Pages -->
+  <url>
+    <loc>https://akshartaxconsultancy.com/calculator/incometax</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/calculator/gst</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/calculator/tds</loc>
+  </url>
+  <url>
+    <loc>https://akshartaxconsultancy.com/calculator/netprofit</loc>
+  </url>
+
+  <!-- Contact Page -->
+  <url>
+    <loc>https://akshartaxconsultancy.com/contact</loc>
+  </url>
+
+</urlset>
